@@ -1,0 +1,6 @@
+CustomerID,Product,Sales,Region,Date
+1,Laptop,50000,North,2026-01-10
+2,Mobile,20000,South,2026-02-15
+1,Tablet,15000,North,2026-03-12
+3,Laptop,50000,East,2026-04-18
+4,Mobile,25000,West,2026-05-20
